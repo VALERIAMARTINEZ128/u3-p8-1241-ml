@@ -1,0 +1,13 @@
+Cliente_ID,Gasto_Mensual,Frecuencia_Pedidos,Categoria_Favorita,Segmento,Producto_Recomendado
+C-001,150,1,Accesorios,2,"Descuentos 2x1 en Moda, Calzado y Articulos Deportivos"
+C-002,180,2,Hogar,2,"Descuentos 2x1 en Moda, Calzado y Articulos Deportivos"
+C-003,200,1,Accesorios,2,"Descuentos 2x1 en Moda, Calzado y Articulos Deportivos"
+C-004,1200,12,Laptops,0,Ofertas Flash y Envios Gratis en Accesorios Economicos
+C-005,1350,14,Smartphones,0,Ofertas Flash y Envios Gratis en Accesorios Economicos
+C-006,1500,15,Audio Pro,0,Ofertas Flash y Envios Gratis en Accesorios Economicos
+C-007,500,5,Ropa,1,"Membresia VIP, Preventa de Smartphones y Laptops de Gama Alta"
+C-008,550,6,Calzado,1,"Membresia VIP, Preventa de Smartphones y Laptops de Gama Alta"
+C-009,600,5,Deportes,1,"Membresia VIP, Preventa de Smartphones y Laptops de Gama Alta"
+C-010,1400,13,Laptops,0,Ofertas Flash y Envios Gratis en Accesorios Economicos
+C-011,170,2,Hogar,2,"Descuentos 2x1 en Moda, Calzado y Articulos Deportivos"
+C-012,520,6,Ropa,1,"Membresia VIP, Preventa de Smartphones y Laptops de Gama Alta"

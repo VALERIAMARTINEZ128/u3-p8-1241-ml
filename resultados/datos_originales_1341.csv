@@ -1,0 +1,13 @@
+Device_ID,Consumo_Watts,Mensajes_MQTT_Hora,Tipo_Dispositivo
+IOT-001,2,60,Sensor Puerta
+IOT-002,3,120,Termómetro
+IOT-003,1,30,Foco LED
+IOT-004,4,90,Sensor Movimiento
+IOT-005,1800,10,Aire Acondicionado
+IOT-006,2200,15,Calentador
+IOT-007,2000,12,Horno
+IOT-008,2400,20,Aire Acondicionado
+IOT-009,120,3600,Cámara IP
+IOT-010,150,4000,Timbre Video
+IOT-011,110,3500,Cámara IP
+IOT-012,140,4200,Monitor Bebé
